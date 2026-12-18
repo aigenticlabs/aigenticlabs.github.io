@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services · AI Agentic Labs</title>
+<meta name="description" content="Sites web, applications, agents IA, données, infrastructure et conseil : les services informatiques d’AI Agentic Labs, laboratoire de recherche appliquée en IA agentique.">
+<meta name="theme-color" content="#F7F5F0">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Services · AI Agentic Labs">
+<meta property="og:description" content="Des solutions informatiques conçues par un laboratoire d’IA agentique : de l’idée à la mise en ligne, puis au suivi.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧭%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{
+  --paper:#F7F5F0; --white:#FFFFFF; --ink:#14161A; --muted:#5A5F66; --soft:#3A3F46;
+  --line:#E4E0D6; --accent:#1F6F5B;
+  --head:'Space Grotesk',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%}
+a{color:var(--accent)}
+a:hover{color:var(--ink)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--head);margin:0}
+p{margin:0}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 14px;border-radius:6px;z-index:10}
+.skip:focus{left:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+.band{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:24px}
+.cols{display:flex;flex-wrap:wrap;gap:48px}
+.cols>div{flex:1 1 360px}
+
+header .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:28px;padding-bottom:28px}
+.brand{font-family:var(--head);font-weight:700;font-size:20px}
+nav{display:flex;gap:24px;font-size:15px}
+
+.hero{padding-top:96px;padding-bottom:88px}
+.eyebrow{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-weight:700;font-size:clamp(2.25rem,6vw,4rem);line-height:1.05;margin:16px 0 24px;max-width:880px}
+.lead{font-size:clamp(1.15rem,2.2vw,1.375rem);max-width:680px;margin-bottom:36px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:12px 28px;border-radius:8px;font-weight:500;text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--ink);color:#fff}
+.btn-ghost{border:1px solid var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+
+section{padding:88px 0}
+section.tight{padding:72px 0}
+h2{font-weight:700;font-size:clamp(1.5rem,3vw,2rem);margin-bottom:16px}
+.band h2.m32,h2.m32{margin-bottom:32px}
+.props>div{flex:1 1 220px}
+.num{color:var(--accent);font-family:var(--head);font-weight:700}
+.props strong{font-weight:500}
+.text{color:var(--soft);max-width:760px}
+.text+.text{margin-top:16px}
+
+.card{flex:1 1 220px;border:1px solid var(--line);border-radius:12px;padding:28px;background:var(--paper)}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p{color:var(--soft)}
+
+.belief{background:var(--ink);color:var(--paper)}
+.belief p{font-family:var(--head);font-weight:500;font-size:clamp(1.5rem,3.6vw,2.25rem);line-height:1.25;max-width:840px}
+
+.muted{color:var(--muted)}
+.strong{font-weight:500}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer .wrap{padding-top:28px;padding-bottom:28px}
+
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .hero{padding-top:56px;padding-bottom:56px}
+  section{padding:56px 0}
+  section.tight{padding:48px 0}
+}
+
+.family{padding:72px 0;border-top:1px solid var(--line)}
+.family:first-of-type{border-top:0}
+.fam-head{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;margin-bottom:32px}
+.fam-head h2{margin:0}
+.fam-head p{color:var(--muted);max-width:620px}
+.svc{flex:1 1 300px;display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);border-radius:12px;padding:28px;background:var(--white)}
+.svc h3{font-size:20px}
+.svc p{color:var(--soft);font-size:16px}
+.svc .for{font-size:14px;color:var(--muted)}
+.tag{align-self:flex-start;font-size:12px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);background:#E3EFEA;border-radius:999px;padding:3px 10px}
+.band .svc{background:var(--paper)}
+.svc .more{margin-top:auto;padding-top:6px;font-weight:500;font-size:15px}
+.steps{counter-reset:s;display:flex;flex-wrap:wrap;gap:24px}
+.steps>div{flex:1 1 190px}
+.steps strong{display:block;font-weight:500;margin:4px 0 4px}
+.steps p{color:var(--soft);font-size:15px}
+nav a[aria-current]{color:var(--ink);font-weight:500}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="./" style="color:var(--ink);text-decoration:none">AI Agentic Labs</a>
+    <nav aria-label="Navigation principale">
+      <a href="./">Le laboratoire</a>
+      <a href="services.html" aria-current="page">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+  <div class="wrap hero">
+    <div class="eyebrow">Services</div>
+    <h1>Des solutions informatiques, conçues par un laboratoire d’IA agentique.</h1>
+    <p class="lead">Sites, applications, agents IA, données et infrastructure&nbsp;: nous vous accompagnons de l’idée à la mise en ligne, puis dans le suivi, avec la rigueur d’un laboratoire de recherche.</p>
+    <div class="row" style="gap:16px">
+      <a class="btn btn-primary" href="#contact">Parler de votre projet</a>
+      <a class="btn btn-ghost" href="#web">Voir les services</a>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap tight" style="padding-top:72px;padding-bottom:72px">
+      <h2 class="m32">Chaque réalisation doit être</h2>
+      <div class="row props">
+        <div><div class="num">01</div><strong>Utile</strong><p class="muted">Elle sert d’abord les personnes qui l’utilisent au quotidien.</p></div>
+        <div><div class="num">02</div><strong>Référencée</strong><p class="muted">Elle se trouve facilement, par les moteurs de recherche comme par les agents IA.</p></div>
+        <div><div class="num">03</div><strong>Pilotable</strong><p class="muted">Elle peut être utilisée par un agent IA, la nouvelle interface entre les personnes et les logiciels.</p></div>
+        <div><div class="num">04</div><strong>Sécurisée</strong><p class="muted">Données, accès et processus sont protégés dès la conception.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="family" id="web">
+    <div class="wrap">
+      <div class="fam-head"><div class="num">01</div><h2>Web et applications</h2><p>Des outils numériques clairs, rapides et faciles à faire vivre.</p></div>
+      <div class="row">
+        <div class="svc"><span class="tag">Disponible dès maintenant</span><h3>Sites web</h3><p>Site vitrine, site d’organisation ou d’ONG, site institutionnel&nbsp;: textes, design, mise en ligne.</p><p class="for">Pour les organisations, associations, entreprises et porteurs de projet.</p><a class="more" href="https://tally.so/r/laA4EB?source=site-services">Décrire votre futur site&nbsp;→</a></div>
+        <div class="svc"><span class="tag">Disponible dès maintenant</span><h3>Applications sur mesure</h3><p>Applications web et mobiles de gestion&nbsp;: stock, facturation, suivi d’activité, conçues en partant de l’architecture.</p><p class="for">Pour les PME et organisations dont les outils actuels ne suffisent plus.</p></div>
+        <div class="svc"><h3>Reprise et refonte</h3><p>Moderniser une application existante&nbsp;: code, interface, performance et documentation.</p><p class="for">Pour les équipes qui héritent d’un outil vieillissant.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="family band" id="agents">
+    <div class="wrap">
+      <div class="fam-head"><div class="num">02</div><h2>IA et agents</h2><p>Le cœur du laboratoire, mis au service de vos processus.</p></div>
+      <div class="row">
+        <div class="svc"><span class="tag">Disponible dès maintenant</span><h3>Intégration d’agents IA</h3><p>Des agents qui traitent le courrier, les formulaires ou le suivi des clients, avec une personne qui garde la main.</p><p class="for">Pour les équipes submergées par les tâches répétitives.</p></div>
+        <div class="svc"><span class="tag">Disponible dès maintenant</span><h3>Automatisation</h3><p>Relier vos outils (formulaires, tableurs, bases de données, messagerie) pour que l’information circule sans ressaisie.</p><p class="for">Pour toute structure qui jongle entre plusieurs outils.</p></div>
+        <div class="svc"><h3>Applications pilotables par les agents</h3><p>Audit et mise à niveau de vos applications pour qu’elles soient trouvées et utilisées par les agents IA (Agentic UX, Agentic SEO).</p><p class="for">Pour les éditeurs de logiciels et services en ligne.</p></div>
+        <div class="svc"><h3>Modèles sur mesure</h3><p>Prévision, classification, assistant qui répond à partir des documents de votre organisation.</p><p class="for">Pour les organisations qui disposent de données ou de documents à valoriser.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="family" id="donnees">
+    <div class="wrap">
+      <div class="fam-head"><div class="num">03</div><h2>Données</h2><p>Des données propres, au bon endroit, qui aident à décider.</p></div>
+      <div class="row">
+        <div class="svc"><h3>Ingénierie de données</h3><p>Collecte, nettoyage, bases de données et chaînes de traitement fiables et reproductibles.</p><p class="for">Pour les structures dont les données sont dispersées.</p></div>
+        <div class="svc"><h3>Analyse et tableaux de bord</h3><p>Indicateurs, rapports et tableaux de bord lisibles par les décideurs et les bailleurs.</p><p class="for">Pour les directions, programmes et projets financés.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="family band" id="infrastructure">
+    <div class="wrap">
+      <div class="fam-head"><div class="num">04</div><h2>Infrastructure et exploitation</h2><p>Mettre en ligne, faire tourner et protéger dans la durée.</p></div>
+      <div class="row">
+        <div class="svc"><span class="tag">Disponible dès maintenant</span><h3>Déploiement</h3><p>Conteneurs Docker, cloud et livraison automatique, pour déplacer et mettre à jour vos services sans surprise.</p><p class="for">Pour les applications qui doivent passer du prototype à la production.</p></div>
+        <div class="svc"><span class="tag">Disponible dès maintenant</span><h3>Domaine, hébergement et e-mails</h3><p>Nom de domaine, hébergement et adresses e-mail professionnelles au nom de votre organisation.</p><p class="for">Pour toute structure qui veut une présence en ligne à son nom.</p></div>
+        <div class="svc"><span class="tag">Disponible dès maintenant</span><h3>Maintenance et support</h3><p>Mises à jour, corrections et accompagnement après la mise en ligne.</p><p class="for">Pour garder un site ou une application en bonne santé.</p></div>
+        <div class="svc"><h3>Sécurité de base</h3><p>Sauvegardes, gestion des accès et des secrets, bonnes pratiques de protection des données.</p><p class="for">Pour les structures qui manipulent des données sensibles.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="family" id="conseil">
+    <div class="wrap">
+      <div class="fam-head"><div class="num">05</div><h2>Conseil, formation et recherche</h2><p>Cadrer, transmettre et explorer avec vous.</p></div>
+      <div class="row">
+        <div class="svc"><span class="tag">Disponible dès maintenant</span><h3>Conseil en architecture et stratégie IA</h3><p>Cadrer un projet avant de le construire&nbsp;: besoins, choix techniques, feuille de route, risques.</p><p class="for">Pour les décideurs qui veulent investir au bon endroit.</p></div>
+        <div class="svc"><h3>Formation et ateliers</h3><p>Ateliers en français sur l’IA agentique, l’automatisation et le développement assisté par agents.</p><p class="for">Pour les équipes, écoles et communautés.</p></div>
+        <div class="svc"><h3>Partenariat de recherche</h3><p>Bancs d’essai et recherche appliquée sur un problème de votre domaine&nbsp;: énergie, agriculture, logistique, santé.</p><p class="for">Pour les institutions et entreprises qui veulent explorer avant d’investir.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <section>
+      <div class="wrap">
+        <h2 class="m32">Comment nous travaillons</h2>
+        <div class="steps">
+          <div><div class="num">1</div><strong>Vos besoins</strong><p>Vous nous décrivez votre projet, par écrit ou lors d’un premier échange.</p></div>
+          <div><div class="num">2</div><strong>Proposition et proforma</strong><p>Nous vous adressons une offre claire et adaptée.</p></div>
+          <div><div class="num">3</div><strong>Échange de validation</strong><p>Trente à quarante-cinq minutes pour ajuster ensemble&nbsp;; vous décidez.</p></div>
+          <div><div class="num">4</div><strong>Réalisation</strong><p>Par étapes, avec une démonstration à chaque étape.</p></div>
+          <div><div class="num">5</div><strong>Mise en ligne et suivi</strong><p>Nous livrons, formons vos équipes et restons disponibles.</p></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section id="contact">
+    <div class="wrap cols">
+      <div>
+        <h2>Parlons de votre projet</h2>
+        <p class="text">Dites-nous ce que vous voulez construire&nbsp;: nous revenons vers vous avec une première proposition.</p>
+        <p class="strong" style="margin-top:16px"><a href="mailto:nathanbangwa243@gmail.com">nathanbangwa243@gmail.com</a></p>
+        <p class="muted">Lubumbashi, RD Congo</p>
+      </div>
+      <div>
+        <h2>Un site web&nbsp;?</h2>
+        <p class="text" style="margin-bottom:20px">Notre questionnaire vous guide en quelques minutes et nous permet de préparer une proposition précise.</p>
+        <a class="btn btn-primary" href="https://tally.so/r/laA4EB?source=site-services">Décrire votre futur site</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 AI Agentic Labs · <a href="./">Le laboratoire</a></div>
+</footer>
+</body>
+</html>

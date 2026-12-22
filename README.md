@@ -24,6 +24,7 @@ Notre premier cycle de recherche utilise les marchés financiers comme banc d’
 | Fichier | Rôle |
 |---|---|
 | `index.html` | Page d’accueil statique, autonome, sans étape de compilation |
+| `services.html` | Page des services informatiques du laboratoire (même style, autonome) |
 | `README.md` | Ce document |
 
 Le site est publié par GitHub Pages depuis la branche `main`, dossier racine. Toute modification poussée sur `main` est en ligne en quelques minutes.
